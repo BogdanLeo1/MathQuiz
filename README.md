@@ -16,7 +16,11 @@
 
 
 <img width="478" height="385" alt="image" src="https://github.com/user-attachments/assets/e8339baf-2b92-4d47-b4ed-6a87eb19490c" />
+
+
 3.При запуске программы пользователь видит ,что вместо знаков вопроса теперь рандомные буквы ,с которыми пользователь должен сделать определённые действия за 30 секунд.
+
+
 <img width="484" height="392" alt="image" src="https://github.com/user-attachments/assets/035ca1e3-0795-41f6-aeb9-fc0bb21023a4" />
 
 
