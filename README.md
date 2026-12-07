@@ -24,3 +24,17 @@
 <img width="484" height="392" alt="image" src="https://github.com/user-attachments/assets/035ca1e3-0795-41f6-aeb9-fc0bb21023a4" />
 
 
+4. На последних 5 секундах таймер начинает гореть красным.
+
+<img width="484" height="394" alt="image" src="https://github.com/user-attachments/assets/75b4c3e6-418b-4812-a3dd-e628d02a5e97" />
+
+
+5. После истечения таймера пользователь видит окно об окончании времени.
+
+<img width="483" height="389" alt="image" src="https://github.com/user-attachments/assets/9c52d420-0aac-462c-b9c1-511ff63add95" />
+
+
+
+
+
+
